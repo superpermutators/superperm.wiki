@@ -28,6 +28,12 @@ make DistributedChaffinMethod CFLAGS=-O3
 ./DistributedChaffinMethod
 ```
 
+If you want to specify a team name, so your team can take credit on the [results page](http://ada.mscsnet.mu.edu/ChaffinMethodResults/), add your team name like this:
+
+```
+./DistributedChaffinMethod team "Put your team name here!"
+```
+
 The worker is single-threaded, so it will only use one CPU core. If you want to use multiple cores, you can run multiple instances of the worker. For example, to run eight workers you could run:
 
 ```
