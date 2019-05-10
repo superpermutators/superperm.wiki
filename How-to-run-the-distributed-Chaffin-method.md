@@ -1,6 +1,6 @@
 # If you’re using Windows
 
-Have a look at the instructions in the [README file](https://github.com/superpermutators/superperm/blob/master/DistributedChaffinMethod/README.md#building-under-windows)
+Have a look at the instructions in the [README file](https://github.com/superpermutators/superperm/blob/master/DistributedChaffinMethod/README.md#building-under-windows).
 
 # How to run the distributed Chaffin method on Linux or Mac
 
