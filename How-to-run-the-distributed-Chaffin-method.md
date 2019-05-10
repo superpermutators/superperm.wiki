@@ -2,7 +2,7 @@
 
 Have a look at the instructions in the [README file](https://github.com/superpermutators/superperm/blob/master/DistributedChaffinMethod/README.md#building-under-windows).
 
-# How to run the distributed Chaffin method on Linux or Mac
+# Linux or Mac
 
 ## Before you start
 Before you start, you’ll need a working C compiler on your computer. If you know you have one, you can skip to the next section. If not, you can install one quite easily.
