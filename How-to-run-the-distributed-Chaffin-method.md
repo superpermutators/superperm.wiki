@@ -28,7 +28,7 @@ To just run a single worker from scratch, once you have a working compiler, you 
 ```
 git clone https://github.com/superpermutators/superperm.git
 cd superperm/DistributedChaffinMethod
-make DistributedChaffinMethod CFLAGS=-O3
+make
 ./DistributedChaffinMethod
 ```
 
