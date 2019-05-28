@@ -16,6 +16,12 @@ To give an example of the way the search is pruned, suppose we have established 
 
 The algorithm is described in more detail in this article on the [Chaffin method].
 
+## Following the results
+
+The ongoing results of the search are displayed on the [Distributed Chaffin Method Results](http://www.supermutations.net/ChaffinMethodResults/) web page. This includes a “leader board” for the various participating teams, ranked by the number of GigaNodes they have checked:  that is, the number of different strings in the search tree they have examined, counted in units of billions.
+
+Below the leader board is an overview of the status of the search, which proceeds in iterations that gradually increase the number of wasted digits allowed in the strings.  The aim, of reaching strings that contain all 720 permutations, might be achieved with either 146 or 147 wasted digits; if it is 146, that will set a new record for the shortest superpermutations for six digits.
+
 ## How to get involved
 
 Client software that lets you contribute CPU time from your computer is available in three main forms. Before joining the project, you should be aware that you’ll need a more-or-less continuous internet connection, and you’ll need to be willing to let the program run, uninterrupted, preferably for days at a time, but at least for five or six hours. The individual tasks that the server hands out run for an unpredictable length of time, but it can be up to 90 minutes, so there isn’t really any value in running a client for a short period.
