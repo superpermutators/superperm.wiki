@@ -14,7 +14,7 @@ But the number of strings actually examined can be reduced dramatically by “pr
 
 To give an example of the way the search is pruned, suppose we have established that a string that wastes no more than 80 digits can contain at most 439 permutations (and having built up to this result in stages, we also know the limit for 79 digits, 78 digits, and so on down to 1 wasted digit). If we then move on to a search that aims to find the result when we are allowed to waste 81 digits, as soon as have wasted 1 digit, we will know that we can only add a further 439 permutations, since we can’t exceed the 80 wasted digits that we have left from our original quota of 81. Knowing these limits for **all** the lower numbers of wasted digits lets us prune away any branch of the search where it turns out that whatever we do, we won’t be able to improve on our current result.
 
-The algorithm is described in more detail in this article on the [Chaffin method].
+The algorithm is described in more detail in this article on the [[Chaffin method]].
 
 ## Following the results
 
@@ -44,7 +44,7 @@ This client runs from a command line, not a graphical interface. The full detail
 
 ### Building and running a client from the C source code
 
-If you are using MacOS or a version of Linux, it is fairly easy to compile and run the C source code from a command line. The details are described in the article [How to run the distributed Chaffin method].
+If you are using MacOS or a version of Linux, it is fairly easy to compile and run the C source code from a command line. The details are described in the article [[How to run the distributed Chaffin method]].
 
 If you are running the client this way, make sure you also read the [README file](https://github.com/superpermutators/superperm/blob/master/DistributedChaffinMethod/README.md), for all the details on the various command-line options and different ways to shut down the program.
 
