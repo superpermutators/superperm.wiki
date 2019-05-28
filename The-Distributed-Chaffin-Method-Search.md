@@ -34,6 +34,8 @@ The Java client will run on any reasonably modern desktop or laptop system.  You
 
 The Java client displays a simple graphical user interface, with an information window and a few buttons that you use to register your team name and start, and to stop the program when you wish. Although it is more helpful to the project if you only quit after finishing the current task the client is working on, using the **Finish task & quit** button, if you urgently need to stop the client, the **Give up task & quit** button lets you do that, while informing the server so it can re-assign the task to a different client.
 
+![Java client GUI](http://www.gregegan.net/SCIENCE/Superpermutations/JavaClient.png)
+
 ### The pre-compiled Windows client
 
 The alternative to the Java client is a command-line program written in C. If you are experienced with compiling C programs, you can download the source code and do this yourself, but a **pre-compiled version of the program**, a .exe file that runs under all 64-bit editions of Windows, is available to download from the [Windows64 folder](https://github.com/superpermutators/superperm/tree/master/DistributedChaffinMethod/Windows64) of the project’s repository.
