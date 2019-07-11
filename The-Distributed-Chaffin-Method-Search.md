@@ -57,6 +57,6 @@ If you are running the client this way, make sure you also read the [README file
 
 ### FastDCM, which uses your computer's GPU
 
-As well as the DistributedChaffinMethod client, which runs on the CPU of your computer, there is a client
+As well as the [DistributedChaffinMethod](https://github.com/superpermutators/superperm/tree/master/DistributedChaffinMethod) client, which runs on the CPU of your computer, there is a client
 available that uses the GPU (Graphics Processing Unit) for the bulk of its calculations: [FastDCM](https://github.com/superpermutators/superperm/tree/master/FastDCM). Depending on the exact specifications
 of your system, FastDCM might run several times faster than a single instance of DistributedChaffinMethod.
