@@ -24,7 +24,7 @@ Below the leader board is an overview of the status of the search, which proceed
 
 ## How to get involved
 
-Client software that lets you contribute CPU time from your computer is available in three main forms. Before joining the project, you should be aware that:
+Client software that lets you contribute CPU time from your computer is available in four main forms. Before joining the project, you should be aware that:
 
 * You’ll need a more-or-less continuous internet connection.
 * You’ll need to be willing to let the program run, uninterrupted, preferably for days at a time, but at least for five or six hours.
@@ -54,4 +54,8 @@ This client runs from a command line, not a graphical interface. The full detail
 If you are using MacOS or a version of Linux, it is fairly easy to compile and run the C source code from a command line. The details are described in the article [[How to run the distributed Chaffin method]].
 
 If you are running the client this way, make sure you also read the [README file](https://github.com/superpermutators/superperm/blob/master/DistributedChaffinMethod/README.md), for all the details on the various command-line options and different ways to shut down the program.
+
+As well as the DistributedChaffinMethod client, which runs on the CPU of your computer, there is a client
+available that uses the GPU (Graphics Processing Unit) for the bulk of its calculations: [FastDCM](https://github.com/superpermutators/superperm/tree/master/FastDCM). Depending on the exact specifications
+of your system, FastDCM might run several times faster than a single instance of DistributedChaffinMethod.
 
