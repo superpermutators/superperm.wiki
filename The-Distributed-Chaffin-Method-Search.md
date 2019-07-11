@@ -55,7 +55,8 @@ If you are using MacOS or a version of Linux, it is fairly easy to compile and r
 
 If you are running the client this way, make sure you also read the [README file](https://github.com/superpermutators/superperm/blob/master/DistributedChaffinMethod/README.md), for all the details on the various command-line options and different ways to shut down the program.
 
+### FastDCM, which uses your computer's GPU
+
 As well as the DistributedChaffinMethod client, which runs on the CPU of your computer, there is a client
 available that uses the GPU (Graphics Processing Unit) for the bulk of its calculations: [FastDCM](https://github.com/superpermutators/superperm/tree/master/FastDCM). Depending on the exact specifications
 of your system, FastDCM might run several times faster than a single instance of DistributedChaffinMethod.
-
