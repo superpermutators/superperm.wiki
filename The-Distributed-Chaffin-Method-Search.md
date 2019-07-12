@@ -24,7 +24,7 @@ Below the leader board is an overview of the status of the search, which proceed
 
 ## How to get involved
 
-Client software that lets you contribute CPU time from your computer is available in four main forms. Before joining the project, you should be aware that:
+Client software that lets you contribute CPU (or GPU) time from your computer is available in four main forms. Before joining the project, you should be aware that:
 
 * You’ll need a more-or-less continuous internet connection.
 * You’ll need to be willing to let the program run, uninterrupted, preferably for days at a time, but at least for five or six hours.
